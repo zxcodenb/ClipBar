@@ -1,0 +1,4 @@
+Package {
+    name: "clipbar"
+    ffi: Ffi { symbols: ["clipbar_*"] }
+}
